@@ -7,7 +7,7 @@ My first **UiPath Maestro Flow**. It reads a shipment notice from Gmail, identif
 
 ## Flow overview
 
-![Complete Maestro Flow](assets/01-complete-flow.png)
+![Complete Maestro Flow](assests/01-complete-flow.png)
 
 ```mermaid
 flowchart TD
@@ -139,7 +139,7 @@ Output Variables: `recommendation`, `rationale`, `productMatch`, `lotOverlap`, `
 
 ### Note - Create a Storage Bucket on Same Tenant Folder
 Upload file `resources/Supplier_Quality_Recall_Policy.pdf`, this will act as 'Context' for Agent 2.
-![Storage Bucket View](assets/02-storage-bucket.png)
+![Storage Bucket View](assests/02-storage-bucket.png)
 
 ### 9. Needs a human? (Decision)
 
