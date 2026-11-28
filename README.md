@@ -168,6 +168,7 @@ The reviewer sees the supplier, shipment details, recommendation, rationale, mat
 ## Results
 
 The test document names **Rizo Lopez Foods, Inc.**, which has an FDA recall on record. The expected disposition is `HOLD` or `REVIEW`, which opens the human review form. Results can change as openFDA data updates.
+![Expected Results](assests/03-expected-results.png)
 
 
 
